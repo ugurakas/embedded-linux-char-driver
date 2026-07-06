@@ -1,3 +1,7 @@
+#define DEVICE_NAME "mychardev"
+
+static int major_number;
+
 #include <linux/init.h>
 #include <linux/module.h>
 
